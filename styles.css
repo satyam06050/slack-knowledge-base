@@ -128,6 +128,8 @@ body:has(.route-view:target) .home-view, body:has(.route-view:has(:target)) .hom
 .article-body img { display: block; max-width: 100%; height: auto; margin: 17px 0; border-radius: 6px; }
 .article-body .callout { margin: 16px 0; padding: 12px 15px; border: 1px solid #ded2df; border-radius: 5px; background: var(--soft-plum); }
 .article-body .callout.warning { border-color: #e3d6b8; background: #f8f4e9; }
+.source-note { margin-top: 24px !important; padding-top: 13px; border-top: 1px solid var(--line); color: #77716a; font-size: 10px; }
+.source-note a { font-weight: 600; text-decoration: none; }
 code { padding: 2px 4px; border-radius: 3px; background: #f1eee9; color: #693e68; font: 10px Consolas, monospace; }
 .feedback-static { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 29px; padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: #69635e; font-size: 10px; }
 .feedback-static span { color: #8a847d; }

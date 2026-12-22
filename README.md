@@ -8,9 +8,9 @@ Open `index.html` directly in a browser. The site does not need Node.js, npm, a 
 
 ## HTML/CSS-only limitations
 
-HTML and CSS cannot search article metadata or Markdown text, parse Markdown/frontmatter, calculate reading time, generate a table of contents, or save feedback. Search and feedback controls are visibly disabled. The table of contents shows an explanatory placeholder. Article sections have placeholder metadata and body content until you add static HTML.
+HTML and CSS cannot search article metadata or Markdown text, parse Markdown/frontmatter, calculate reading time, generate a table of contents, or save feedback. Search and feedback controls are visibly disabled. The table of contents explains that it is not generated per article. Reading time is a manually entered estimate.
 
-Markdown files and a CSV registry are provided as authoring references, but the browser does not load either file. Markdown must be converted to HTML manually before it can be displayed. Adding an entry to the CSV alone does not automatically create a page or add navigation links.
+The starter guides contain practical, task-oriented content. The Getting Started with Slack guide includes the user-provided overview, setup steps, workspace joining, interface tour, tips, troubleshooting, and FAQs. Other guides summarize core tasks and include official Slack source links for current interface labels and plan-specific details. Markdown files and a CSV registry are provided as authoring references, but the browser does not load either file. Markdown must be converted to HTML manually before it can be displayed. Adding an entry to the CSV alone does not automatically create a page or add navigation links.
 
 ## Add an article
 
@@ -20,7 +20,7 @@ Markdown files and a CSV registry are provided as authoring references, but the 
 4. Convert the Markdown body to semantic HTML manually and place it inside that article section. Add heading IDs and corresponding links in the right-rail contents list if you add headings. The article styles in `styles.css` can be reused for headings, paragraphs, lists, links, blockquotes, tables, and code.
 5. Update the neighboring previous/next links and related links when appropriate.
 
-The provided routes already contain article placeholders for the initial navigation. Replace the matching placeholder section rather than creating another route with the same ID.
+The provided routes contain guide content for all initial articles. Edit the matching article section rather than creating another route with the same ID.
 
 ## Images
 

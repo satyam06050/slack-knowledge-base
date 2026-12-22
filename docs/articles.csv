@@ -1,27 +1,27 @@
-category,title,slug,markdown_path,description,related_slugs
-Getting Started,What is Slack?,what-is-slack,docs/getting-started/what-is-slack.md,,
-Getting Started,Create an account,create-an-account,docs/getting-started/create-an-account.md,,
-Getting Started,Join a workspace,join-a-workspace,docs/getting-started/join-a-workspace.md,,
-Workspace Management,Workspace overview,workspace-overview,docs/workspace/workspace-overview.md,,
-Workspace Management,Manage your profile,manage-profile,docs/workspace/manage-profile.md,,
-Workspace Management,Notifications and preferences,notifications-preferences,docs/workspace/notifications-preferences.md,,
-Channels,Create a channel,create-a-channel,docs/channels/create-a-channel.md,,
-Channels,Join a channel,join-a-channel,docs/channels/join-a-channel.md,,
-Channels,Public vs. private channels,public-vs-private,docs/channels/public-vs-private.md,,
-Channels,Manage channel settings,channel-settings,docs/channels/channel-settings.md,,
-Messaging,Send a message,send-a-message,docs/messaging/send-a-message.md,,
-Messaging,Direct messages,direct-messages,docs/messaging/direct-messages.md,,
-Messaging,Threads and replies,threads-replies,docs/messaging/threads-replies.md,,
-Messaging,Mentions and reactions,mentions-reactions,docs/messaging/mentions-reactions.md,,
-Collaboration,Huddles,huddles,docs/collaboration/huddles.md,,
-Collaboration,Canvas,canvas,docs/collaboration/canvas.md,,
-Collaboration,Share files,share-files,docs/collaboration/share-files.md,,
-Integrations,Browse apps,browse-apps,docs/integrations/browse-apps.md,,
-Integrations,Connect an app,connect-an-app,docs/integrations/connect-an-app.md,,
-Integrations,Manage connected apps,manage-connected-apps,docs/integrations/manage-connected-apps.md,,
-Administration,Manage members,manage-members,docs/administration/manage-members.md,,
-Administration,Roles and permissions,roles-permissions,docs/administration/roles-permissions.md,,
-Administration,Security settings,security-settings,docs/administration/security-settings.md,,
-Troubleshooting,Login problems,login-problems,docs/troubleshooting/login-problems.md,,
-Troubleshooting,Notification problems,notification-problems,docs/troubleshooting/notification-problems.md,,
-Troubleshooting,Common issues,common-issues,docs/troubleshooting/common-issues.md,,
+"category","title","slug","markdown_path","description","related_slugs","official_source_url"
+"Getting Started","Getting Started with Slack","what-is-slack","docs/getting-started/what-is-slack.md","A complete beginner guide to Slack, account setup, workspaces, the interface, tips, troubleshooting, and FAQs.","","https://slack.com/help/articles/115004071768-What-is-Slack"
+"Getting Started","Create an account","create-an-account","docs/getting-started/create-an-account.md","A Slack account is associated with a workspace and its sign-in method.","","https://slack.com/help/articles/212675257-Join-a-Slack-workspace-Join-a-Slack-workspace-Join-a-Slack-workspace"
+"Getting Started","Join a workspace","join-a-workspace","docs/getting-started/join-a-workspace.md","Workspace access can start with an invitation or an email sign-in.","","https://slack.com/help/articles/212675257-Join-a-Slack-workspace-Join-a-Slack-workspace-Join-a-Slack-workspace"
+"Workspace Management","Workspace overview","workspace-overview","docs/workspace/workspace-overview.md","A workspace is the shared home for people, channels and collaboration in Slack.","","https://slack.com/intl/en-gb/help/articles/218080037-Getting-started-for-new-Slack-users"
+"Workspace Management","Manage your profile","manage-profile","docs/workspace/manage-profile.md","Your profile helps coworkers recognize you and understand your role.","","https://slack.com/help/articles/204092246-edit-your-profile"
+"Workspace Management","Notifications and preferences","notifications-preferences","docs/workspace/notifications-preferences.md","Notification preferences determine what activity reaches you and where.","","https://slack.com/help/articles/201355156-Configure-Your-Slack-notifications"
+"Channels","Create a channel","create-a-channel","docs/channels/create-a-channel.md","Channels give a team a shared place for a project, topic or group.","","https://slack.com/help/articles/201402297-Create-a-channeldesktop-2"
+"Channels","Join a channel","join-a-channel","docs/channels/join-a-channel.md","Public channels can be browsed by eligible workspace members; private channels require an invitation.","","https://slack.com/intl/en-gb/help/articles/205239967-join-a-channel"
+"Channels","Public vs. private channels","public-vs-private","docs/channels/public-vs-private.md","Channel visibility controls who can discover and read its conversations.","","https://slack.com/help/articles/360017938993-What-is-a-channel-What-is-a-channel"
+"Channels","Manage channel settings","channel-settings","docs/channels/channel-settings.md","Channel details include identifying information and conversation controls.","","https://slack.com/intl/en-gb/help/articles/201654083-Set-a-conversation-topic-or-channel-description"
+"Messaging","Send a message","send-a-message","docs/messaging/send-a-message.md","Messages are the basic way to share updates and start conversations in Slack.","","https://slack.com/intl/en-gb/help/articles/201457107-send-and-read-messages"
+"Messaging","Direct messages","direct-messages","docs/messaging/direct-messages.md","Direct messages are smaller conversations outside of channels.","","https://slack.com/help/articles/212281468-Understand-direct-messages"
+"Messaging","Threads and replies","threads-replies","docs/messaging/threads-replies.md","Threads keep replies attached to a specific message.","","https://slack.com/intl/en-gb/help/articles/115000769927-Use-threads-to-organise-discussions"
+"Messaging","Mentions and reactions","mentions-reactions","docs/messaging/mentions-reactions.md","Mentions call attention to people, while reactions provide a quick response.","","https://slack.com/help/articles/205240127-Use-mentions-in-Slack"
+"Collaboration","Huddles","huddles","docs/collaboration/huddles.md","Huddles are informal live conversations inside a channel or direct message.","","https://slack.com/help/articles/4402059015315-Use-huddles-in-Slack/"
+"Collaboration","Canvas","canvas","docs/collaboration/canvas.md","A canvas is a formatted space for information that needs more structure than a message.","","https://slack.com/help/articles/203950418-Use-a-canvas-in-Slack"
+"Collaboration","Share files","share-files","docs/collaboration/share-files.md","Files can be added to conversations and shared with people who have access.","","https://slack.com/help/articles/201330736-Add-files-to-Slack"
+"Integrations","Browse apps","browse-apps","docs/integrations/browse-apps.md","Slack apps connect services and tools to conversations and workflows.","","https://slack.com/help/articles/360001537467-Guide-to-apps-in-Slack"
+"Integrations","Connect an app","connect-an-app","docs/integrations/connect-an-app.md","Installing an app and connecting your own account are related but distinct steps.","","https://slack.com/help/articles/202035138-Add-apps-to-your-Slack-workspace"
+"Integrations","Manage connected apps","manage-connected-apps","docs/integrations/manage-connected-apps.md","Workspace app access can be reviewed and changed by people with the right permissions.","","https://slack.com/help/articles/360003125231-Remove-apps-and-custom-integrations-from-your-workspace"
+"Administration","Manage members","manage-members","docs/administration/manage-members.md","Member management includes invitations, account status and access to a workspace.","","https://slack.com/help/articles/201330256-invite-new-members-to-your-workspace"
+"Administration","Roles and permissions","roles-permissions","docs/administration/roles-permissions.md","Slack roles determine which administrative tasks a member can perform.","","https://slack.com/help/articles/218124397-Change-a-members-role"
+"Administration","Security settings","security-settings","docs/administration/security-settings.md","Security settings help administrators manage sign-in protection and review access.","","https://slack.com/help/articles/212221668-Mandatory-workspace-two-factor-authentication-"
+"Troubleshooting","Login problems","login-problems","docs/troubleshooting/login-problems.md","Start by confirming the sign-in method and email address associated with the workspace.","","https://slack.com/help/articles/212681477-Sign-in-to-Slack"
+"Troubleshooting","Notification problems","notification-problems","docs/troubleshooting/notification-problems.md","Notification issues can involve device settings, Slack preferences or workspace behavior.","","https://slack.com/help/articles/360001559367-Troubleshoot-Slack-notifications"
+"Troubleshooting","Common issues","common-issues","docs/troubleshooting/common-issues.md","Connection and loading problems may come from the app, browser or network.","","https://slack.com/help/articles/205138367-Troubleshoot-connection-issues."
