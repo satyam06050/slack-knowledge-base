@@ -41,3 +41,6 @@ This is a static site. For GitHub Pages, publish the repository root from the `m
 - `docs/articles.csv` is the central human-maintained article manifest.
 - `docs/ARTICLE_TEMPLATE.md` is a frontmatter and Markdown starting point.
 - `assets/images/` is the location for images used in article HTML.
+## Blogs
+
+The HTML/CSS blog section lives in `blogs/index.html` and `blogs/meet-slack-canvas.html`. Open `blogs/index.html` directly to view the blog homepage, or serve the repository root with a local static file server to use the `/blogs/` route. The article uses verified Slack CDN images and links to Slack’s official YouTube video. The linked video avoids YouTube Error 153 when the page is opened from a local file, which does not provide a normal HTTP Referer. The CDN images are referenced remotely because the local shell could not resolve the CDN host for downloading them.
