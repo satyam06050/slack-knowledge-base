@@ -1,71 +1,43 @@
 # Slack Docs
 
-A responsive, client-side documentation portal built with Vite, vanilla JavaScript, and Marked. It is an independent learning project and is not affiliated with or endorsed by Slack Technologies.
+A responsive, static documentation portal concept for Slack. The project uses HTML and CSS only, as required. It is independent and is not affiliated with or endorsed by Slack Technologies.
 
-The interface is ready for your documentation. Most registered pages show a friendly placeholder until their Markdown files are added. The short **Markdown preview (sample)** page demonstrates supported formatting and is clearly labelled so it is easy to replace or remove.
+## Open locally
 
-## Run locally
+Open `index.html` directly in a browser. The site does not need Node.js, npm, a package manager, a framework, or a build tool. Article and collection links use URL fragments, so selecting one changes the visible section without loading another document. Native `<details>` elements expand and collapse the sidebar groups.
 
-You need Node.js 20 or newer and npm.
+## HTML/CSS-only limitations
 
-```sh
-npm install
-npm run dev
-```
+HTML and CSS cannot search article metadata or Markdown text, parse Markdown/frontmatter, calculate reading time, generate a table of contents, or save feedback. Search and feedback controls are visibly disabled. The table of contents shows an explanatory placeholder. Article sections have placeholder metadata and body content until you add static HTML.
 
-Open the local URL printed by Vite (usually `http://localhost:5173`). Use `npm run build` to create a production build in `dist/`, or `npm run preview` to preview that build locally.
+Markdown files and a CSV registry are provided as authoring references, but the browser does not load either file. Markdown must be converted to HTML manually before it can be displayed. Adding an entry to the CSV alone does not automatically create a page or add navigation links.
 
 ## Add an article
 
-1. Create a Markdown file under `src/docs/`, in the folder for its category. For example: `src/docs/channels/create-a-channel.md`.
-2. Add an entry for it to the matching category in `src/data/articles.js`. The category tuple supplies its URL slug and sidebar label. Add a matching description in the `descriptions` object when you want a concise summary in search and article placeholders.
-3. Use a slug that matches the filename. The registry entry defines the article route, category, title, and file path; the Markdown frontmatter can provide the displayed metadata:
+1. Copy `docs/ARTICLE_TEMPLATE.md` to the appropriate category folder, for example `docs/channels/create-a-channel.md`, then add the Markdown and frontmatter.
+2. Add the article’s category, title, slug, Markdown path, description, and optional related slugs to `docs/articles.csv`.
+3. In `index.html`, add the article link to both the desktop sidebar and the mobile navigation’s matching category. Add it to that collection’s list and create an article section whose `id` is `article-<slug>` (for example `article-create-a-channel`).
+4. Convert the Markdown body to semantic HTML manually and place it inside that article section. Add heading IDs and corresponding links in the right-rail contents list if you add headings. The article styles in `styles.css` can be reused for headings, paragraphs, lists, links, blockquotes, tables, and code.
+5. Update the neighboring previous/next links and related links when appropriate.
 
-   ```md
-   ---
-   title: Create a channel
-   description: A short summary for the article page and search.
-   category: Channels
-   slug: create-a-channel
-   lastUpdated: 2026-12-22
-   ---
+The provided routes already contain article placeholders for the initial navigation. Replace the matching placeholder section rather than creating another route with the same ID.
 
-   # Create a channel
+## Images
 
-   Add your article content here.
-   ```
+Place image files in `assets/images/` and reference them from article HTML with useful alt text:
 
-The frontmatter fields are optional. The registry title and description are used as fallbacks. The site discovers Markdown files in `src/docs/` at build time; a file is searchable only when it has a registry entry. Articles without a file stay in the navigation and show a placeholder. Category cards and navigation groups are generated from the category registry.
-
-Markdown headings, links, lists, blockquotes, tables, inline and fenced code, and images are supported. Use normal Markdown image syntax and descriptive alt text, for example:
-
-```md
-![A descriptive caption for the illustration](assets/images/example.png)
+```html
+<img src="assets/images/example.png" alt="Describe the image for readers who cannot see it">
 ```
-
-Put image files in `public/assets/images/`. Files inside `public/` are copied to the site root during build, so reference them from Markdown as `assets/images/filename.png`.
 
 ## Deploy
 
-### GitHub Pages
+This is a static site. For GitHub Pages, publish the repository root from the `main` branch in **Settings → Pages → Deploy from a branch**. A static host such as Vercel can serve `index.html` and `styles.css` from the repository root without a build command.
 
-The included `.github/workflows/deploy.yml` builds and publishes the site when changes are pushed to `main`. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. The relative Vite base path supports both this project site and a Vercel root deployment.
+## Files
 
-### Vercel
-
-Import the repository into Vercel. It detects Vite automatically; use `npm run build` as the build command and `dist` as the output directory. No server or environment variables are required.
-
-## Project map
-
-```text
-src/
-  components/    Header, sidebar, article view, table of contents, navigation, icons
-  data/          Category and article registry plus Markdown discovery
-  docs/          Markdown article content, grouped by category
-  main.js        Routing and interactive behavior
-  styles.css     Design system and responsive layouts
-public/
-  assets/images/ Images referenced by Markdown files
-```
-
-Search covers registered titles, summaries, categories, and any available Markdown text. `Ctrl+K` or `Cmd+K` focuses search; arrow keys and Enter move through and open results. All navigation is client-side, and official Slack Help Center links open Slack's public support site.
+- `index.html` contains the page shell, article links, category views, and empty article sections.
+- `styles.css` contains the responsive layout, theme, and fragment-based active states.
+- `docs/articles.csv` is the central human-maintained article manifest.
+- `docs/ARTICLE_TEMPLATE.md` is a frontmatter and Markdown starting point.
+- `assets/images/` is the location for images used in article HTML.
