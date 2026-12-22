@@ -1,0 +1,6 @@
+import { categories } from '../data/articles.js';
+import { icon } from './icons.js';
+
+export function Sidebar() {
+  return `<aside class="sidebar" id="docs-sidebar"><div class="sidebar-top"><span>DOCUMENTATION</span><button class="icon-button mobile-close" aria-label="Close navigation">${icon('close')}</button></div><nav class="side-nav" aria-label="Documentation sections"><a href="#/" class="side-home" data-home>${icon('home',17)}<span>Overview</span></a>${categories.map(category => `<section class="nav-group" data-category="${category.id}"><button class="category-button" aria-expanded="true" aria-controls="nav-${category.id}"><span class="category-icon">${category.icon}</span><span>${category.label}</span><span class="category-chevron">${icon('chevron',15)}</span></button><div class="category-items" id="nav-${category.id}">${category.articles.length ? category.articles.map(([slug, title]) => `<a class="article-link" href="#/article/${slug}" data-article="${slug}">${title}</a>`).join('') : `<p class="empty-category">Articles will appear here</p>`}</div></section>`).join('')}</nav><div class="sidebar-note"><span class="note-dot"></span><span>Independent learning project</span></div></aside>`;
+}
