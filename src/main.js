@@ -52,7 +52,12 @@ function render() {
   toc.innerHTML = TableOfContents(currentHeadings);
   document.querySelectorAll('.article-link').forEach(link => { const active = link.dataset.article === activeSlug; link.classList.toggle('active', active); if (active) link.closest('.nav-group').classList.add('is-active'); });
   const activeArticle = articleBySlug[activeSlug];
-  if (activeArticle) document.querySelector(`[data-category="${activeArticle.categoryId}"] .category-items`)?.classList.remove('collapsed');
+  if (activeArticle) {
+    const group = document.querySelector(`[data-category="${activeArticle.categoryId}"]`);
+    const button = group?.querySelector('.category-button');
+    button?.setAttribute('aria-expanded', 'true');
+    group?.querySelector('.category-items')?.classList.remove('collapsed');
+  }
   window.scrollTo({ top: 0, behavior: 'instant' });
   closeDrawer();
   observeHeadings();
