@@ -8,7 +8,7 @@ Open `index.html` directly in a browser. The site does not need Node.js, npm, a 
 
 ## HTML/CSS-only limitations
 
-HTML and CSS cannot search article metadata or Markdown text, parse Markdown/frontmatter, calculate reading time, generate a table of contents, or save feedback. Search and feedback controls are visibly disabled. The table of contents explains that it is not generated per article. Reading time is a manually entered estimate.
+HTML and CSS cannot search article metadata or Markdown text, parse Markdown/frontmatter, calculate reading time, generate a table of contents, or save feedback. Search is omitted because HTML/CSS alone cannot provide working client-side search. Feedback controls are visibly disabled. The table of contents explains that it is not generated per article. Reading time is a manually entered estimate.
 
 The starter guides contain practical, task-oriented content. The Getting Started with Slack guide includes the user-provided overview, setup steps, workspace joining, interface tour, tips, troubleshooting, and FAQs. Other guides summarize core tasks and include official Slack source links for current interface labels and plan-specific details. Markdown files and a CSV registry are provided as authoring references, but the browser does not load either file. Markdown must be converted to HTML manually before it can be displayed. Adding an entry to the CSV alone does not automatically create a page or add navigation links.
 
